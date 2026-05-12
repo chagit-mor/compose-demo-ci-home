@@ -1,8 +1,1 @@
-services:
-  app:
-    build: ./app
 
-  tests:
-    build: ./tests
-    depends_on:
-      - app
